@@ -2,6 +2,8 @@
 
 <p align="center"><img src="docs/images/banner-gradient.png" alt="android-keyboard" width="720"></p>
 
+> **Source:** [gitlab.kriss.li/Darknetzz/android-keyboard](https://gitlab.kriss.li/Darknetzz/android-keyboard) on GitLab (issues, merge requests, CI). [github.com/Darknetzz/android-keyboard](https://github.com/Darknetzz/android-keyboard) is a read-only push mirror.
+
 HeliBoard is a privacy-conscious and customizable open-source keyboard, based on AOSP / OpenBoard.
 Does not use internet permission, and thus is 100% offline.
 
