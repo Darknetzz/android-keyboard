@@ -70,6 +70,7 @@ class KeyboardSwitcher private constructor() {
         view.setHardwareAcceleratedDrawingEnabled(isHardwareAcceleratedDrawingEnabled)
         view.keyboardActionListener = latinIME.mKeyboardActionListener
         latinIME.prefs().registerOnSharedPreferenceChangeListener(view)
+        view.requestApplyInsets() // views inflated late don't get insets, so they would be behind the navigation bar
         clipboardHistory = view
         return view
     }
@@ -79,6 +80,7 @@ class KeyboardSwitcher private constructor() {
         val view = mainKeyboardFrame.emojiPalettes.inflate() as EmojiPalettesView
         view.setHardwareAcceleratedDrawingEnabled(isHardwareAcceleratedDrawingEnabled)
         view.setKeyboardActionListener(latinIME.mKeyboardActionListener)
+        view.requestApplyInsets() // see above
         emojiPalettes = view
         return view
     }
