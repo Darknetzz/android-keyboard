@@ -1,6 +1,6 @@
 # HeliBoard
 
-<p align="center"><img src="docs/images/banner-gradient.png" alt="android-keyboard" width="720"></p>
+<p align="center"><img src="docs/images/banner.png" alt="Roste Keyboard: Types everything. Sends nothing." width="720"></p>
 
 > **Source:** [gitlab.kriss.li/Darknetzz/android-keyboard](https://gitlab.kriss.li/Darknetzz/android-keyboard) on GitLab (issues, merge requests, CI). [github.com/Darknetzz/android-keyboard](https://github.com/Darknetzz/android-keyboard) is a read-only push mirror.
 

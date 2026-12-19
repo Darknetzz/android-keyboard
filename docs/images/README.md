@@ -1,31 +1,11 @@
-# android-keyboard artwork
+# Artwork
 
-Dark flat-vector branding for README / GitLab avatar / social share.
+| File | Use | Size |
+|------|-----|------|
+| `logo.svg` / `.png` | Project avatar | 512×512 |
+| `logo-transparent.svg` / `.png` | Light or dark backgrounds, keys are see-through | 512×512 |
+| `banner.svg` / `.png` | README header and social preview | 1280×640 |
 
-**Palette:** accent `#3ddc84` · secondary `#166534` · canvas `#071a12`
+**Palette:** accent `#3ddc84` · accent on light `#1fae62` · canvas `#071a12`
 
-## Layouts
-
-### Adb-keeper style (root)
-
-| File | Size |
-|------|------|
-| `logo-{solid,gradient,transparent}.png` | 512×512 |
-| `banner-{solid,gradient,transparent}.png` | 1280×640 |
-
-### Code style
-
-| Path | Contents |
-|------|----------|
-| `repo/` | Transparent 1×1 / 16×9 (+ label) |
-| `bg-solid/repo/` | Solid dark canvas variants |
-| `bg-gradient/repo/` | Gradient + glow variants |
-| `og/android-keyboard.png` | Open Graph 1280×640 |
-| `svg-src/` | SVG sources |
-| `ai/` | Optional AI atmospheric banner |
-
-## Regenerate
-
-```bash
-python batch_generate.py --only android-keyboard
-```
+`python generate.py` rewrites the SVGs (needs `fonttools` and the Cascadia Mono font). The PNGs are exported from the SVGs with a browser.
