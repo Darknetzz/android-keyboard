@@ -21,7 +21,7 @@ A pull request should:
 * keep the diff small, which also makes merging new HeliBoard versions easier
 * make changes that not everyone will want optional
 * link the source of any code that isn't yours, which must be compatible with the [GPL-3.0](LICENSE)
-* contain only code you understand and can explain
+* contain only code you understand and can explain, and say if you used AI (see [AI_USAGE.md](AI_USAGE.md))
 
 Changes that won't be accepted:
 

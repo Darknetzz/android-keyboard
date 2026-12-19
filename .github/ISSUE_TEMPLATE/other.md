@@ -8,6 +8,6 @@ tl;dr:
 * search for duplicates, also in closed issues
 * a single issue per topic
 * ONLY add screenshots when necessary, and reduce their size
-* write it yourself
+* say if you used AI, and check that what it wrote is correct
 
 <!-- please remove above text before submitting, and choose a meaningful title for your issue -->
