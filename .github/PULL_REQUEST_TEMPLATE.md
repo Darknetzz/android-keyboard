@@ -1,3 +1,3 @@
-Please make sure you are at least reasonably close to the contribution guidelines, especially regarding LLM use: https://github.com/HeliBorg/HeliBoard/blob/main/CONTRIBUTING.md#guidelines
-Due to maintainer availability, your PR may take quite some time to be addressed. This especially applies to large PRs.
+Please read the contribution guidelines first: https://github.com/Darknetzz/android-keyboard/blob/main/CONTRIBUTING.md
+Accepted pull requests are applied through GitLab, not merged on GitHub.
 <!-- (please remove the text above before submitting the PR) -->
